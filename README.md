@@ -1,6 +1,8 @@
 # ⚡ NFA to DFA Conversion Visualizer
 
-🌐 **Live Demo:** https://nfa-to-dfa-conversion-visualizer-psi.vercel.app/  
+🌐 **Live Demo:** 
+   **Vercel:** https://nfa-to-dfa-conversion-visualizer-psi.vercel.app/  
+   **Firebase:** https://nfa-dfa-visualizer-420ec.web.app
 📂 **GitHub Repo:** https://github.com/Mahendra194/NFA-to-DFA-Conversion-Visualizer
 
 An interactive web app that visually walks you through the **Subset Construction Algorithm** — the technique used to convert a Nondeterministic Finite Automaton (NFA) into a Deterministic Finite Automaton (DFA).
